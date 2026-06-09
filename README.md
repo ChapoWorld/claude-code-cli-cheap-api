@@ -20,3 +20,11 @@ Once you have your custom key and Base URL, simply inject them into your termina
 export ANTHROPIC_API_KEY="your_purchased_api_key"
 export ANTHROPIC_BASE_URL="your_custom_base_url"
 claude
+
+For Windows (PowerShell):
+
+PowerShell
+$env:ANTHROPIC_API_KEY="your_purchased_api_key"
+$env:ANTHROPIC_BASE_URL="your_custom_base_url"
+claude
+Why this works: The Claude CLI tool natively respects the ANTHROPIC_BASE_URL environment variable. By pointing it to our cached endpoint, all your terminal AI tasks become lightning-fast and incredibly cheap.
